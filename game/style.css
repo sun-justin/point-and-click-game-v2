@@ -1,0 +1,33 @@
+/* Lanterns of Pasar Senja: the page around the canvas. Dark like the
+   market at night, the canvas centred, nothing else competing with it. */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #160a20;
+  min-height: 100%;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+#game {
+  display: block;
+  width: min(1280px, 100vw);
+  height: auto;
+  background: #1b1440;
+  cursor: default;
+}
+
+#status {
+  max-width: 1280px;
+  margin: 8px 16px 16px;
+  color: #ffeecf;
+  font-size: 14px;
+  line-height: 1.5;
+  text-align: center;
+}
